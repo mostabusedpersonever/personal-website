@@ -1,6 +1,6 @@
 # My personal website
 
-This is the personal website of Andrin Price Meier, 07.04.1989, Bahnhofstrasse, 8620 Wetzikon.
+This is the personal website of John Smith (formerly known as Andrin Price Meier), 07.04.1989, Bahnhofstrasse, 8620 Wetzikon.
 
 # My personal statement
 
